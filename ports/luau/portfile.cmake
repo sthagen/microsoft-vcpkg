@@ -4,10 +4,12 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO luau-lang/luau
     REF "${VERSION}"
-    SHA512 6b28070a50c1574640710e3282af9baf50c4f955236a52b2049aad5ca1e4f14410a9d4d430b1e960e6cee27c91de6918c4ee7cfdb06c08e2a0244e32a21646ea
+    SHA512 82482bd8a53c975734fd31c3ad0ee42a2d2ab51de25191b324b7c9398ea9027b8d84ee422bf1f198a3631cfcdec43a8420637dd081db1f00827758879db7ed84
     HEAD_REF master
     PATCHES
         cmake-config-export.patch
+        fix-stackpusher-header.patch
+        exclude-unused-isocline.patch
 )
 
 vcpkg_check_features(

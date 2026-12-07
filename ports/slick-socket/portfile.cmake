@@ -2,7 +2,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO SlickQuant/slick-socket
     REF "v${VERSION}"
-    SHA512 dd63d5f39e05a12cd703289535389c746772cdd3185957dc11e35a668243e5c5ea2faeb603aea3da9f53b753d86eb01bda9cea88400ad990eeb8a48b29dad758
+    SHA512 a633c5d6424356993003df0b5c345d851eacdeba040c1b2b85cda56d20efe81e4b44e74a7b0685ed0e2b90e9cf5d54f7ab4c0b5f0707a87af7b9c3ea51b5104d
     HEAD_REF main
 )
 

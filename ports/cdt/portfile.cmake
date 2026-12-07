@@ -2,7 +2,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO artem-ogre/CDT
     REF "${VERSION}"
-    SHA512 23461a24dce11716feb6ceb3b681decb7fe69a62dc7427cfc1f52fc156f9b777cf8f15fa22fa88732f0c0a1814a11ba179269f0826ea6555c4c66fb4a0856f94
+    SHA512 15cf7f12aaddbf89eba48a8884ca9f57ccc4f44a8e94f5719df22141beea2a8f19de9d36fa9e573c790bfc8520db56e972ea5774cc23942cce02387ee027e8fe
     HEAD_REF master
 )
 
@@ -27,7 +27,10 @@ vcpkg_cmake_install()
 vcpkg_cmake_config_fixup(CONFIG_PATH cmake)
 
 if (CDT_USE_AS_COMPILED_LIBRARY)
-    file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/include")
+    file(REMOVE_RECURSE
+        "${CURRENT_PACKAGES_DIR}/debug/include"
+        "${CURRENT_PACKAGES_DIR}/debug/share"
+	)
 endif()
 
 vcpkg_install_copyright(FILE_LIST
